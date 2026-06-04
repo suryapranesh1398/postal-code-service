@@ -1,0 +1,15 @@
+[
+  {
+    "city": "Calgary",
+    "state": "Alberta",
+    "stateCode": "AB",
+    "country": "Canada",
+    "countryCode": "CA",
+    "zipCode": "T2E6M4",
+    "gmtOffset": "-7",
+    "gmtOffsetDST": "-6",
+    "dstObserved": "1",
+    "latitude": "51.0478",
+    "longitude": "-114.0585"
+  }
+]

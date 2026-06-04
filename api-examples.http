@@ -1,0 +1,95 @@
+### Sample Postman Collection for Postal Code Service
+
+# Create Postal Code
+POST http://localhost:8090/api/v1/postal-codes
+Content-Type: application/json
+
+{
+  "city": "Calgary",
+  "state": "Alberta",
+  "stateCode": "AB",
+  "country": "Canada",
+  "countryCode": "CA",
+  "zipCode": "T2E6M4",
+  "gmtOffset": "-7",
+  "gmtOffsetDST": "-6",
+  "dstObserved": "1",
+  "latitude": "51.0478",
+  "longitude": "-114.0585"
+}
+
+###
+
+# Get Postal Code by Zip Code
+GET http://localhost:8090/api/v1/postal-codes/zip/T2E6M4
+
+###
+
+# Get All Postal Codes
+GET http://localhost:8090/api/v1/postal-codes
+
+###
+
+# Get Postal Codes by City
+GET http://localhost:8090/api/v1/postal-codes?city=Calgary
+
+###
+
+# Get Postal Codes by State
+GET http://localhost:8090/api/v1/postal-codes?state=Alberta
+
+###
+
+# Get Postal Codes by Country
+GET http://localhost:8090/api/v1/postal-codes?country=Canada
+
+###
+
+# Get Postal Codes by City and State
+GET http://localhost:8090/api/v1/postal-codes?city=Calgary&state=Alberta
+
+###
+
+# Get Postal Codes by GMT Offset
+GET http://localhost:8090/api/v1/postal-codes?gmtOffset=-7
+
+###
+
+# Search Postal Codes by Partial Zip
+GET http://localhost:8090/api/v1/postal-codes/search?zipCode=T2E
+
+###
+
+# Update Postal Code
+PUT http://localhost:8090/api/v1/postal-codes/{id}
+Content-Type: application/json
+
+{
+  "city": "Calgary",
+  "latitude": "51.0500"
+}
+
+###
+
+# Delete Postal Code by ID
+DELETE http://localhost:8090/api/v1/postal-codes/{id}
+
+###
+
+# Delete Postal Code by Zip Code
+DELETE http://localhost:8090/api/v1/postal-codes/zip/T2E6M4
+
+###
+
+# Health Check
+GET http://localhost:8090/actuator/health
+
+###
+
+# Metrics
+GET http://localhost:8090/actuator/metrics
+
+###
+
+# Prometheus Metrics
+GET http://localhost:8090/actuator/prometheus
